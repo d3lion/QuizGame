@@ -1,0 +1,26 @@
+#cajaJuego {
+display: grid;
+grid-template-columns: repeat(10, 30px); /* 10 columnas de 30px */
+grid-template-rows: repeat(20, 30px);    /* 20 filas de 30px */
+gap: 2px;
+margin: 0 auto; /* Centra horizontalmente */
+width: max-content; /* Se ajusta al contenido */
+padding: 20px;
+background-color: #e387875b;
+}
+
+.bloque {
+width: 30px;
+height: 30px;
+background-color: rgba(15, 16, 16, 0.935);
+border: 1px solid #362b2b;
+}
+
+body{
+    background-color: rgb(52, 49, 49);
+}
+
+#scoreboard{
+    font-size: 4rem;
+    text-align: center;
+}

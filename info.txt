@@ -1,0 +1,16 @@
+Poner informacion interesante debajo de cada bandera pais o tabla periodica, o pelicula
+tabla periodica
+banderas
+	-Banderas por continentes
+	-Banderas con eleccion
+	-Banderas sin eleccion
+	-Cantidad de banderas
+geolocalizar paises
+	-Geolocalizar por continentes
+historia paises
+	-Elegir dificultad
+peliculas
+canciones
+cultura general
+harry potter
+el señor de los anillos
